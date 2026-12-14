@@ -1,10 +1,10 @@
 [
   {
-    «title»: «Первый сайт»,
-    «description»: «HTML, CSS, Bootstrap»
+    "title": "Первый сайт",
+    "description": "HTML, CSS, Bootstrap"
   },
   {
-    «title»: «Форма обратной связи»,
-    «description»: «Проверка полей на JavaScript»
+    "title": "Форма обратной связи",
+    "description": "Проверка полей на JavaScript"
   }
 ]
