@@ -1,56 +1,28 @@
-body {
-  font-family: Arial, sans-serif;
-  margin: 0;
-  padding: 0;
-  background: #f5f5f5;
-  color: #333;
-}
-
-header {
-  background: #222;
-  padding: 1rem;
-}
-
-nav a {
+header .nav-link {
   color: #fff;
-  text-decoration: none;
-  margin-right: 1.5rem;
-  font-weight: bold;
+  padding-left: 0;
 }
 
-nav a:hover {
+header .nav-link.active {
   text-decoration: underline;
 }
 
-main {
-  padding: 2rem;
-  max-width: 960px;
-  margin: auto;
+body.dark-theme {
+  background: #121212;
+  color: #eee;
 }
 
-/* Стили для секции с заголовком и фото */
-.hero {
-  text-align: center; /* центрируем содержимое по горизонтали */
-  margin-bottom: 2rem;
+.dark-theme footer {
+  background: #1e1e1e;
 }
 
-.hero h1 {
-  margin: 0 0 1.5rem 0; /* отступ только снизу, чтобы отделить от фото */
-  font-size: 3rem;
+.dark-theme .card,
+.dark-theme .modal-content,
+.dark-theme .form-control {
+  background: #222;
+  color: #eee;
 }
 
-.hero-image {
-  max-width: 100%;      /* фото не будет шире экрана */
-  height: auto;         /* сохраняет пропорции */
-  border-radius: 8px;  /* скругление углов (по желанию) */
-  box-shadow: 0 4px 8px rgba(0,0,0,0.1); /* лёгкая тень */
-  display: block;       /* убирает лишние отступы снизу у картинки */
-  margin: 0 auto;       /* центрирует фото по горизонтали */
-}
-
-footer {
-  text-align: center;
-  padding: 1rem;
-  margin-top: 2rem;
-  background: #eee;
+.dark-theme .form-control::placeholder {
+  color: #aaa;
 }
